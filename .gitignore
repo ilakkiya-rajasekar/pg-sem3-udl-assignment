@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Outputs and generated files
+outputs/
+*.png
+*.log
+*.csv
+
+# Large data files
+*.parquet
+*.zip
+*.pdf
+
+# Assignment script (not part of final submission)
+../assignment_autoencoders.py
+
+# Internal docs
+CLAUDE.md
+professor_summary.md
+execution.log
+
+# Extra screenshots folder (keep root BITS_infrastructure_usage.jpg)
+screenshots/
